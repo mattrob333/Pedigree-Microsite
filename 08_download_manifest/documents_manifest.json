@@ -1,0 +1,210 @@
+[
+  {
+    "id": "00_start_here_investor_overview",
+    "title": "00 Start Here Investor Overview",
+    "category": "00_start_here",
+    "relativePath": "00_start_here/00_start_here_investor_overview.md",
+    "markdownDownloadPath": "/downloads/md/00_start_here_investor_overview.md",
+    "pdfDownloadPath": "/downloads/pdf/00_start_here_investor_overview.pdf"
+  },
+  {
+    "id": "01_one_page_teaser",
+    "title": "01 One Page Teaser",
+    "category": "01_investor",
+    "relativePath": "01_investor/01_one_page_teaser.md",
+    "markdownDownloadPath": "/downloads/md/01_one_page_teaser.md",
+    "pdfDownloadPath": "/downloads/pdf/01_one_page_teaser.pdf"
+  },
+  {
+    "id": "02_investor_memo",
+    "title": "02 Investor Memo",
+    "category": "01_investor",
+    "relativePath": "01_investor/02_investor_memo.md",
+    "markdownDownloadPath": "/downloads/md/02_investor_memo.md",
+    "pdfDownloadPath": "/downloads/pdf/02_investor_memo.pdf"
+  },
+  {
+    "id": "03_pitch_deck_outline",
+    "title": "03 Pitch Deck Outline",
+    "category": "01_investor",
+    "relativePath": "01_investor/03_pitch_deck_outline.md",
+    "markdownDownloadPath": "/downloads/md/03_pitch_deck_outline.md",
+    "pdfDownloadPath": "/downloads/pdf/03_pitch_deck_outline.pdf"
+  },
+  {
+    "id": "04_market_opportunity",
+    "title": "04 Market Opportunity",
+    "category": "01_investor",
+    "relativePath": "01_investor/04_market_opportunity.md",
+    "markdownDownloadPath": "/downloads/md/04_market_opportunity.md",
+    "pdfDownloadPath": "/downloads/pdf/04_market_opportunity.pdf"
+  },
+  {
+    "id": "05_competitive_matrix",
+    "title": "05 Competitive Matrix",
+    "category": "01_investor",
+    "relativePath": "01_investor/05_competitive_matrix.md",
+    "markdownDownloadPath": "/downloads/md/05_competitive_matrix.md",
+    "pdfDownloadPath": "/downloads/pdf/05_competitive_matrix.pdf"
+  },
+  {
+    "id": "06_product_vision",
+    "title": "06 Product Vision",
+    "category": "02_product",
+    "relativePath": "02_product/06_product_vision.md",
+    "markdownDownloadPath": "/downloads/md/06_product_vision.md",
+    "pdfDownloadPath": "/downloads/pdf/06_product_vision.pdf"
+  },
+  {
+    "id": "07_product_screens_guide",
+    "title": "07 Product Screens Guide",
+    "category": "02_product",
+    "relativePath": "02_product/07_product_screens_guide.md",
+    "markdownDownloadPath": "/downloads/md/07_product_screens_guide.md",
+    "pdfDownloadPath": "/downloads/pdf/07_product_screens_guide.pdf"
+  },
+  {
+    "id": "08_product_roadmap",
+    "title": "08 Product Roadmap",
+    "category": "02_product",
+    "relativePath": "02_product/08_product_roadmap.md",
+    "markdownDownloadPath": "/downloads/md/08_product_roadmap.md",
+    "pdfDownloadPath": "/downloads/pdf/08_product_roadmap.pdf"
+  },
+  {
+    "id": "09_worker_workspace_brief",
+    "title": "09 Worker Workspace Brief",
+    "category": "02_product",
+    "relativePath": "02_product/09_worker_workspace_brief.md",
+    "markdownDownloadPath": "/downloads/md/09_worker_workspace_brief.md",
+    "pdfDownloadPath": "/downloads/pdf/09_worker_workspace_brief.pdf"
+  },
+  {
+    "id": "10_agent_manifest_studio_brief",
+    "title": "10 Agent Manifest Studio Brief",
+    "category": "02_product",
+    "relativePath": "02_product/10_agent_manifest_studio_brief.md",
+    "markdownDownloadPath": "/downloads/md/10_agent_manifest_studio_brief.md",
+    "pdfDownloadPath": "/downloads/pdf/10_agent_manifest_studio_brief.pdf"
+  },
+  {
+    "id": "11_outcomes_dashboard_brief",
+    "title": "11 Outcomes Dashboard Brief",
+    "category": "02_product",
+    "relativePath": "02_product/11_outcomes_dashboard_brief.md",
+    "markdownDownloadPath": "/downloads/md/11_outcomes_dashboard_brief.md",
+    "pdfDownloadPath": "/downloads/pdf/11_outcomes_dashboard_brief.pdf"
+  },
+  {
+    "id": "12_responsibility_layer_whitepaper_v2_1",
+    "title": "12 Responsibility Layer Whitepaper V2 1",
+    "category": "03_technical",
+    "relativePath": "03_technical/12_responsibility_layer_whitepaper_v2_1.md",
+    "markdownDownloadPath": "/downloads/md/12_responsibility_layer_whitepaper_v2_1.md",
+    "pdfDownloadPath": "/downloads/pdf/12_responsibility_layer_whitepaper_v2_1.pdf"
+  },
+  {
+    "id": "13_technical_architecture_appendix",
+    "title": "13 Technical Architecture Appendix",
+    "category": "03_technical",
+    "relativePath": "03_technical/13_technical_architecture_appendix.md",
+    "markdownDownloadPath": "/downloads/md/13_technical_architecture_appendix.md",
+    "pdfDownloadPath": "/downloads/pdf/13_technical_architecture_appendix.pdf"
+  },
+  {
+    "id": "14_manifest_schema_appendix",
+    "title": "14 Manifest Schema Appendix",
+    "category": "03_technical",
+    "relativePath": "03_technical/14_manifest_schema_appendix.md",
+    "markdownDownloadPath": "/downloads/md/14_manifest_schema_appendix.md",
+    "pdfDownloadPath": "/downloads/pdf/14_manifest_schema_appendix.pdf"
+  },
+  {
+    "id": "15_runtime_enforcement_roadmap",
+    "title": "15 Runtime Enforcement Roadmap",
+    "category": "03_technical",
+    "relativePath": "03_technical/15_runtime_enforcement_roadmap.md",
+    "markdownDownloadPath": "/downloads/md/15_runtime_enforcement_roadmap.md",
+    "pdfDownloadPath": "/downloads/pdf/15_runtime_enforcement_roadmap.pdf"
+  },
+  {
+    "id": "16_ai_responsibility_mapping_workshop",
+    "title": "16 Ai Responsibility Mapping Workshop",
+    "category": "04_gtm",
+    "relativePath": "04_gtm/16_ai_responsibility_mapping_workshop.md",
+    "markdownDownloadPath": "/downloads/md/16_ai_responsibility_mapping_workshop.md",
+    "pdfDownloadPath": "/downloads/pdf/16_ai_responsibility_mapping_workshop.pdf"
+  },
+  {
+    "id": "17_ciso_sales_narrative",
+    "title": "17 Ciso Sales Narrative",
+    "category": "04_gtm",
+    "relativePath": "04_gtm/17_ciso_sales_narrative.md",
+    "markdownDownloadPath": "/downloads/md/17_ciso_sales_narrative.md",
+    "pdfDownloadPath": "/downloads/pdf/17_ciso_sales_narrative.pdf"
+  },
+  {
+    "id": "18_design_partner_plan",
+    "title": "18 Design Partner Plan",
+    "category": "04_gtm",
+    "relativePath": "04_gtm/18_design_partner_plan.md",
+    "markdownDownloadPath": "/downloads/md/18_design_partner_plan.md",
+    "pdfDownloadPath": "/downloads/pdf/18_design_partner_plan.pdf"
+  },
+  {
+    "id": "19_fireflies_validation_quotes",
+    "title": "19 Fireflies Validation Quotes",
+    "category": "04_gtm",
+    "relativePath": "04_gtm/19_fireflies_validation_quotes.md",
+    "markdownDownloadPath": "/downloads/md/19_fireflies_validation_quotes.md",
+    "pdfDownloadPath": "/downloads/pdf/19_fireflies_validation_quotes.pdf"
+  },
+  {
+    "id": "20_investor_microsite_content",
+    "title": "20 Investor Microsite Content",
+    "category": "05_microsite",
+    "relativePath": "05_microsite/20_investor_microsite_content.md",
+    "markdownDownloadPath": "/downloads/md/20_investor_microsite_content.md",
+    "pdfDownloadPath": "/downloads/pdf/20_investor_microsite_content.pdf"
+  },
+  {
+    "id": "21_microsite_build_spec",
+    "title": "21 Microsite Build Spec",
+    "category": "05_microsite",
+    "relativePath": "05_microsite/21_microsite_build_spec.md",
+    "markdownDownloadPath": "/downloads/md/21_microsite_build_spec.md",
+    "pdfDownloadPath": "/downloads/pdf/21_microsite_build_spec.pdf"
+  },
+  {
+    "id": "22_microsite_build_prompt",
+    "title": "22 Microsite Build Prompt",
+    "category": "05_microsite",
+    "relativePath": "05_microsite/22_microsite_build_prompt.md",
+    "markdownDownloadPath": "/downloads/md/22_microsite_build_prompt.md",
+    "pdfDownloadPath": "/downloads/pdf/22_microsite_build_prompt.pdf"
+  },
+  {
+    "id": "23_visual_asset_generation_plan",
+    "title": "23 Visual Asset Generation Plan",
+    "category": "06_visuals",
+    "relativePath": "06_visuals/23_visual_asset_generation_plan.md",
+    "markdownDownloadPath": "/downloads/md/23_visual_asset_generation_plan.md",
+    "pdfDownloadPath": "/downloads/pdf/23_visual_asset_generation_plan.pdf"
+  },
+  {
+    "id": "CODEX_MASTER_PROMPT",
+    "title": "Codex Master Prompt",
+    "category": "Root",
+    "relativePath": "CODEX_MASTER_PROMPT.md",
+    "markdownDownloadPath": "/downloads/md/CODEX_MASTER_PROMPT.md",
+    "pdfDownloadPath": "/downloads/pdf/CODEX_MASTER_PROMPT.pdf"
+  },
+  {
+    "id": "README",
+    "title": "Readme",
+    "category": "Root",
+    "relativePath": "README.md",
+    "markdownDownloadPath": "/downloads/md/README.md",
+    "pdfDownloadPath": "/downloads/pdf/README.pdf"
+  }
+]
